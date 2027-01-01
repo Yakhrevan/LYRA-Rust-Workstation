@@ -3,10 +3,15 @@ name = "lyra-control-center"
 version = "1.0.0"
 edition = "2021"
 authors = ["Yakhrevan Sriramkumar <yakhrevan@users.noreply.github.com>"]
-description = "LYRA Control Center — Lightweight application, resource, and workstation management interface for Ubuntu 22.04"
+description = "LYRA Control Center — Lightweight native Rust application, resource, and workstation manager for Ubuntu 22.04"
 repository = "https://github.com/Yakhrevan/LYRA-Rust-Workstation"
 homepage = "https://github.com/Yakhrevan/LYRA-Brand-System"
 documentation = "https://github.com/Yakhrevan/LYRA-Rust-Workstation/blob/main/docs/ARCHITECTURE.md"
 license = "MIT"
-keywords = ["lyra", "workstation", "ubuntu", "gtk", "system-manager"]
+keywords = ["lyra", "workstation", "ubuntu", "egui", "system-manager"]
 categories = ["gui", "os::linux-apis"]
+
+[dependencies]
+eframe = "0.29"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
