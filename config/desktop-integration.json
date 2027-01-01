@@ -1,0 +1,23 @@
+{
+  "mime_types": [
+    "inode/directory",
+    "text/html",
+    "x-scheme-handler/http",
+    "x-scheme-handler/https",
+    "text/plain",
+    "image/png",
+    "image/jpeg",
+    "application/pdf",
+    "video/mp4",
+    "audio/mpeg"
+  ],
+  "expected_appearance": {
+    "gtk_theme": "LYRA-WhiteSur-Dark",
+    "shell_theme": "LYRA-WhiteSur-Dark",
+    "icon_theme": "LYRA-WhiteSur-dark",
+    "cursor_theme": "LYRA-WhiteSur-cursors",
+    "button_layout": "close,minimize,maximize:",
+    "dock_position": "BOTTOM"
+  },
+  "nautilus_fallback_required": true
+}

@@ -1,0 +1,31 @@
+{
+  "protected_engineering": {
+    "ros2_distro": "humble",
+    "ros2_paths": ["/opt/ros/humble"],
+    "build_tools": ["colcon", "rosdep", "vcstool", "gcc", "g++", "cmake", "make", "python3", "git"],
+    "sim_and_viz": ["gazebo", "rviz2", "foxglove-studio"],
+    "embedded": ["/opt/st", "stm32cubeide"],
+    "gpu_and_ai": ["nvidia-driver", "cuda", "pytorch", "ComfyUI", "docker"],
+    "ssh_and_auth": ["~/.ssh", "~/.gitconfig", "~/.config/gh"]
+  },
+  "protected_desktop": {
+    "desktop_environment": "ubuntu:GNOME",
+    "gnome_shell_version": "42",
+    "themes": ["LYRA-WhiteSur-Dark", "LYRA-WhiteSur-Light"],
+    "icons": ["LYRA-WhiteSur-dark", "LYRA-WhiteSur"],
+    "cursors": ["LYRA-WhiteSur-cursors"],
+    "extensions": [
+      "user-theme@gnome-shell-extensions.gcampax.github.com",
+      "lyra-robotics-panel@lyra.local",
+      "lyra-desktop-hub@lyra.local",
+      "lyra-lockscreen-timer@lyra.local",
+      "lyra-midnight-panel@lyra.local",
+      "ding@rastersoft.com",
+      "ubuntu-appindicators@ubuntu.com",
+      "ubuntu-dock@ubuntu.com"
+    ]
+  },
+  "protected_cli_commands": [
+    "ls", "cd", "cat", "grep", "find", "sed", "awk", "cp", "mv", "rm", "ps", "top", "curl", "bash"
+  ]
+}

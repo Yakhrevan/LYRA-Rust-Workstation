@@ -1,0 +1,14 @@
+# Backups, logs, and transaction records (never upload personal data)
+backups/*
+!backups/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Local machine-specific audit and migration reports
+reports/*.json
+reports/system-audit.md
+reports/migration-report.md
+*.bak
+*.tmp
+*.swp
+.DS_Store

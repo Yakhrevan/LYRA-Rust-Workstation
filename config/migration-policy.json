@@ -1,0 +1,23 @@
+{
+  "policy_version": "1.0.0",
+  "target_os": "Ubuntu 22.04 LTS (jammy)",
+  "target_desktop": "GNOME 42 (ubuntu:GNOME)",
+  "preserve_desktop_appearance": true,
+  "preserve_gnu_coreutils": true,
+  "preserve_bash": true,
+  "allow_global_gtk_overrides": false,
+  "allow_system_lib_upgrades": false,
+  "allow_untrusted_ppas": false,
+  "require_backup_before_modify": true,
+  "install_alongside_first": true,
+  "require_validation_before_default_switch": true,
+  "never_run_full_as_root": true,
+  "priority_order": [
+    "System stability and security",
+    "Preservation of existing macOS appearance",
+    "Preservation of existing functionality",
+    "Lower RAM and CPU consumption",
+    "Improved application performance",
+    "Rust-based implementation"
+  ]
+}
