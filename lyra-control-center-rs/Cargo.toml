@@ -1,0 +1,12 @@
+[package]
+name = "lyra-control-center"
+version = "1.0.0"
+edition = "2021"
+authors = ["Yakhrevan Sriramkumar <yakhrevan@users.noreply.github.com>"]
+description = "LYRA Control Center — Lightweight application, resource, and workstation management interface for Ubuntu 22.04"
+repository = "https://github.com/Yakhrevan/LYRA-Rust-Workstation"
+homepage = "https://github.com/Yakhrevan/LYRA-Brand-System"
+documentation = "https://github.com/Yakhrevan/LYRA-Rust-Workstation/blob/main/docs/ARCHITECTURE.md"
+license = "MIT"
+keywords = ["lyra", "workstation", "ubuntu", "gtk", "system-manager"]
+categories = ["gui", "os::linux-apis"]
