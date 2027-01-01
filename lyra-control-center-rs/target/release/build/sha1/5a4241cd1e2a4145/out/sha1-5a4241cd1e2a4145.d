@@ -1,0 +1,10 @@
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/sha1/5a4241cd1e2a4145/out/sha1-5a4241cd1e2a4145.d: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress/soft.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress/x86.rs
+
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/sha1/5a4241cd1e2a4145/out/libsha1-5a4241cd1e2a4145.rlib: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress/soft.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress/x86.rs
+
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/sha1/5a4241cd1e2a4145/out/libsha1-5a4241cd1e2a4145.rmeta: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress/soft.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress/x86.rs
+
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/lib.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress/soft.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha1-0.10.7/src/compress/x86.rs:

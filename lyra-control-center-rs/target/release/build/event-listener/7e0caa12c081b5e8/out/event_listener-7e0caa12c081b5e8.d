@@ -1,0 +1,9 @@
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/event-listener/7e0caa12c081b5e8/out/event_listener-7e0caa12c081b5e8.d: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/intrusive.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/notify.rs
+
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/event-listener/7e0caa12c081b5e8/out/libevent_listener-7e0caa12c081b5e8.rlib: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/intrusive.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/notify.rs
+
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/event-listener/7e0caa12c081b5e8/out/libevent_listener-7e0caa12c081b5e8.rmeta: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/intrusive.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/notify.rs
+
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/lib.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/intrusive.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/event-listener-5.4.2/src/notify.rs:

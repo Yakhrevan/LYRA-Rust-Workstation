@@ -1,0 +1,8 @@
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/wayland-protocols-plasma/1b31da5c6fbe1224/out/wayland_protocols_plasma-1b31da5c6fbe1224.d: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-plasma-0.3.12/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-plasma-0.3.12/src/protocol_macro.rs
+
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/wayland-protocols-plasma/1b31da5c6fbe1224/out/libwayland_protocols_plasma-1b31da5c6fbe1224.rlib: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-plasma-0.3.12/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-plasma-0.3.12/src/protocol_macro.rs
+
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/wayland-protocols-plasma/1b31da5c6fbe1224/out/libwayland_protocols_plasma-1b31da5c6fbe1224.rmeta: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-plasma-0.3.12/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-plasma-0.3.12/src/protocol_macro.rs
+
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-plasma-0.3.12/src/lib.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-plasma-0.3.12/src/protocol_macro.rs:

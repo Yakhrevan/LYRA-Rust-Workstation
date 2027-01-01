@@ -1,0 +1,9 @@
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/egui-winit/e6e20b1356c02862/out/egui_winit-e6e20b1356c02862.d: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/clipboard.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/window_settings.rs
+
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/egui-winit/e6e20b1356c02862/out/libegui_winit-e6e20b1356c02862.rlib: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/clipboard.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/window_settings.rs
+
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/egui-winit/e6e20b1356c02862/out/libegui_winit-e6e20b1356c02862.rmeta: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/clipboard.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/window_settings.rs
+
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/lib.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/clipboard.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.29.1/src/window_settings.rs:

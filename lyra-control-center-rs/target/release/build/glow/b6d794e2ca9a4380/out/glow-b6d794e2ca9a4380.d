@@ -1,0 +1,10 @@
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/glow/b6d794e2ca9a4380/out/glow-b6d794e2ca9a4380.d: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/version.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/native.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/gl46.rs
+
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/glow/b6d794e2ca9a4380/out/libglow-b6d794e2ca9a4380.rlib: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/version.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/native.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/gl46.rs
+
+/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/glow/b6d794e2ca9a4380/out/libglow-b6d794e2ca9a4380.rmeta: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/version.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/native.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/gl46.rs
+
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/lib.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/version.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/native.rs:
+/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/gl46.rs:
