@@ -56,7 +56,7 @@ benchmark_launch_cold() {
 
   local t_start t_end
   t_start="$(date +%s%3N)"
-  nohup ${cmd} >/dev/null 2>&1 &
+  nohup "${cmd}" >/dev/null 2>&1 &
   local launched_pid=$!
   sleep "${wait_secs}"
   t_end="$(date +%s%3N)"

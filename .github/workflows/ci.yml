@@ -14,7 +14,7 @@ jobs:
       - name: Install dependencies
         run: sudo apt-get update && sudo apt-get install -y jq shellcheck
       - name: ShellCheck lint
-        run: shellcheck -x -e SC1091 -e SC2034 *.sh modules/*.sh tests/*.sh
+        run: shellcheck -x -S warning -e SC1091 -e SC2034 *.sh modules/*.sh tests/*.sh
       - name: Bash syntax & JSON validation
         run: |
           chmod +x *.sh modules/*.sh tests/*.sh

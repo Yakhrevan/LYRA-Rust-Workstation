@@ -48,11 +48,11 @@ create_backup() {
   gnome-extensions list --enabled > "${dest}/extensions/enabled-extensions.txt" 2>/dev/null || true
 
   # GTK & MIME & local desktop launchers & autostart
-  [[ -d "${HOME}/.config/gtk-3.0" ]] && cp -a "${HOME}/.config/gtk-3.0" "${dest}/gtk/" || true
-  [[ -d "${HOME}/.config/gtk-4.0" ]] && cp -a "${HOME}/.config/gtk-4.0" "${dest}/gtk/" || true
-  [[ -f "${HOME}/.config/mimeapps.list" ]] && cp -a "${HOME}/.config/mimeapps.list" "${dest}/mime/" || true
-  [[ -d "${HOME}/.local/share/applications" ]] && cp -a "${HOME}/.local/share/applications" "${dest}/applications/" || true
-  [[ -d "${HOME}/.config/autostart" ]] && cp -a "${HOME}/.config/autostart" "${dest}/autostart/" || true
+  if [[ -d "${HOME}/.config/gtk-3.0" ]]; then cp -a "${HOME}/.config/gtk-3.0" "${dest}/gtk/" || true; fi
+  if [[ -d "${HOME}/.config/gtk-4.0" ]]; then cp -a "${HOME}/.config/gtk-4.0" "${dest}/gtk/" || true; fi
+  if [[ -f "${HOME}/.config/mimeapps.list" ]]; then cp -a "${HOME}/.config/mimeapps.list" "${dest}/mime/" || true; fi
+  if [[ -d "${HOME}/.local/share/applications" ]]; then cp -a "${HOME}/.local/share/applications" "${dest}/applications/" || true; fi
+  if [[ -d "${HOME}/.config/autostart" ]]; then cp -a "${HOME}/.config/autostart" "${dest}/autostart/" || true; fi
 
   # Package manifests
   dpkg-query -W -f='${Package}\t${Version}\n' > "${dest}/manifests/apt-packages.tsv" 2>/dev/null || true
