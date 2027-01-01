@@ -34,7 +34,8 @@ install_github_tarball_bin() {
   tmp_dir="$(mktemp -d)"
   trap 'rm -rf "${tmp_dir}"' RETURN
 
-  local archive="${tmp_dir}/$(basename "${url}")"
+  local archive
+  archive="${tmp_dir}/$(basename "${url}")"
   log_info "Downloading ${name} (${version}) from ${url}..."
   curl -fL --retry 3 -sS -o "${archive}" "${url}"
 
