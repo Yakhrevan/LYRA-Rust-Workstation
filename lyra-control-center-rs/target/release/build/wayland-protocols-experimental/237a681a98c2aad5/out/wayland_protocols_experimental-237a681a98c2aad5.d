@@ -1,8 +1,0 @@
-/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/wayland-protocols-experimental/237a681a98c2aad5/out/wayland_protocols_experimental-237a681a98c2aad5.d: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-experimental-20250721.0.1/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-experimental-20250721.0.1/src/protocol_macro.rs
-
-/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/wayland-protocols-experimental/237a681a98c2aad5/out/libwayland_protocols_experimental-237a681a98c2aad5.rlib: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-experimental-20250721.0.1/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-experimental-20250721.0.1/src/protocol_macro.rs
-
-/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/wayland-protocols-experimental/237a681a98c2aad5/out/libwayland_protocols_experimental-237a681a98c2aad5.rmeta: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-experimental-20250721.0.1/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-experimental-20250721.0.1/src/protocol_macro.rs
-
-/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-experimental-20250721.0.1/src/lib.rs:
-/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wayland-protocols-experimental-20250721.0.1/src/protocol_macro.rs:

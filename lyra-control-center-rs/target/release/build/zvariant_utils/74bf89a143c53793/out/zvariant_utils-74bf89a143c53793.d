@@ -1,9 +1,0 @@
-/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/zvariant_utils/74bf89a143c53793/out/zvariant_utils-74bf89a143c53793.d: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/case.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/macros.rs
-
-/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/zvariant_utils/74bf89a143c53793/out/libzvariant_utils-74bf89a143c53793.rlib: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/case.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/macros.rs
-
-/home/lyra/Archive/hdd-backup-restore/LyraTech/Lyra Phone Ai Assistant/LYRA-Rust-Workstation/lyra-control-center-rs/target/release/build/zvariant_utils/74bf89a143c53793/out/libzvariant_utils-74bf89a143c53793.rmeta: /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/lib.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/case.rs /home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/macros.rs
-
-/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/lib.rs:
-/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/case.rs:
-/home/lyra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zvariant_utils-2.1.0/src/macros.rs:

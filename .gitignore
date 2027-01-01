@@ -12,3 +12,6 @@ reports/migration-report.md
 *.tmp
 *.swp
 .DS_Store
+
+# Rust build artifacts
+lyra-control-center-rs/target/
